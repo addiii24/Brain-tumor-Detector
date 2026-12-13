@@ -1,0 +1,18 @@
+@import "tailwindcss";
+body { margin: 0; font-family: system-ui, sans-serif; background: #f5f6f8; color: #1d1f23; }
+.page { max-width: 900px; margin: 0 auto; padding: 24px 16px; }
+.sub { color: #5b6270; }
+.controls { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin: 16px 0; }
+button { padding: 8px 18px; border: 0; border-radius: 6px; background: #2563eb; color: #fff; cursor: pointer; }
+button:disabled { background: #9db4e8; cursor: not-allowed; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+figure { margin: 0; background: #fff; padding: 8px; border-radius: 8px; text-align: center; }
+figure img, .placeholder { width: 100%; aspect-ratio: 1; object-fit: contain; background: #000; border-radius: 4px; }
+.placeholder { display: flex; align-items: center; justify-content: center; color: #888; }
+.card { background: #fff; padding: 16px; border-radius: 8px; margin-top: 16px; }
+.bar-row { display: grid; grid-template-columns: 100px 1fr 60px; gap: 8px; align-items: center; margin: 4px 0; }
+.bar { background: #e5e7eb; height: 8px; border-radius: 4px; }
+.bar div { background: #2563eb; height: 100%; border-radius: 4px; }
+.error { background: #fee2e2; color: #991b1b; padding: 10px; border-radius: 6px; }
+.disclaimer { font-size: 13px; color: #6b7280; margin-top: 12px; }
+@media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
